@@ -1,0 +1,12 @@
+{
+  "runtime.version": "Lua 5.1",
+  "workspace.checkThirdParty": false,
+  "workspace.library": [
+    "./.meta/wow-3.3.5a"
+  ],
+  "diagnostics.globals": [
+    "MantleDB"
+  ],
+  "hint.enable": true,
+  "format.enable": false
+}
