@@ -1,32 +1,11 @@
----@type MantleNamespace
-local ns = select(2, ...)
+local _, ns = ...
 
-local Colors = ns.Colors
+---@cast ns MantleNamespace
 
 local frame = CreateFrame("Frame")
 
-local function onAddonLoaded(name)
-  if name ~= ns.name then
-    return
-  end
-
-  MantleDB = MantleDB or {}
-
-  for key, value in pairs(ns.defaults) do
-    if MantleDB[key] == nil then
-      MantleDB[key] = value
-    end
-  end
-
-  ns.db = MantleDB
-
-  frame:UnregisterEvent("ADDON_LOADED")
-
-  print("[" .. Colors.success("Mantle") .. "] Addon version: " .. ns.version)
-end
-
 local handlers = {
-  ADDON_LOADED = onAddonLoaded,
+  ADDON_LOADED = ns.Handlers.AddonLoaded,
 }
 
 frame:SetScript("OnEvent", function(_, event, ...)

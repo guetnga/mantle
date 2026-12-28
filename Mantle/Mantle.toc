@@ -7,5 +7,10 @@
 
 
 Init.lua
+
 UI/Colors.lua
+
+Handlers/Init.lua
+Handlers/AddonLoaded.lua
+
 Main.lua
