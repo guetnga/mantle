@@ -1,0 +1,11 @@
+## Interface: 30300
+## Title: Mantle
+## Notes: Raid aura coverage tracker
+## Author: Christian Guetnga
+## Version: 0.1.0
+## SavedVariables: MantleDB
+
+
+Init.lua
+UI/Colors.lua
+Main.lua
